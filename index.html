@@ -1,0 +1,1853 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F96302" />
+  <meta name="description" content="Shop groceries, snacks, beverages, personal care, and household essentials from SR Super Store in Murad Nagar, Ghaziabad." />
+  <meta property="og:title" content="SR SUPER STORE | Murad Nagar, Ghaziabad" />
+  <meta property="og:description" content="Fresh groceries and daily essentials, delivered across Murad Nagar." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="unnamed.webp" />
+  <title>SR SUPER STORE | A House for Your Daily Needs - Murad Nagar, Ghaziabad</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandOrange: '#F96302',
+            brandOrangeDark: '#DC5300',
+            brandOrangeLight: '#FFF3EB',
+            freshGreen: '#16A34A',
+            freshGreenDark: '#15803D',
+            softBg: '#F8FAFC',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom scrollbar & subtle visual polish */
+    body {
+      background-color: #F8FAFC;
+      color: #1E293B;
+    }
+    .font-display {
+      font-family: 'Poppins', sans-serif;
+    }
+    /* Custom Starburst Badge Animation */
+    @keyframes gentlePulse {
+      0%, 100% { transform: rotate(-6deg) scale(1); }
+      50% { transform: rotate(-3deg) scale(1.04); }
+    }
+    .starburst-badge {
+      animation: gentlePulse 3.5s ease-in-out infinite;
+    }
+    /* Hide scrollbar for horizontal category strip on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    /* Hero store aisle backdrop pattern */
+    .hero-aisle-bg {
+      background:
+        linear-gradient(95deg, rgba(15, 23, 42, 0.90) 0%, rgba(15, 23, 42, 0.72) 48%, rgba(249, 99, 2, 0.35) 100%),
+        repeating-linear-gradient(
+          0deg,
+          #1e293b 0px,
+          #1e293b 58px,
+          #f96302 58px,
+          #f96302 64px
+        );
+    }
+    img {
+      background: #E2E8F0;
+    }
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+    .touch-target {
+      min-height: 44px;
+    }
+    @media (max-width: 639px) {
+      .announcement-mobile {
+        justify-content: center;
+        text-align: center;
+      }
+      .announcement-mobile {
+        min-height: 27px;
+      }
+      body > div.bg-slate-900.text-white.text-xs {
+        padding-top: 4px;
+        padding-bottom: 4px;
+      }
+      .announcement-mobile > div:first-child {
+        width: 100%;
+        justify-content: center;
+        min-width: 0;
+      }
+      .announcement-mobile > div:first-child > span:last-child {
+        display: block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .mobile-header-row {
+        align-items: center;
+        gap: 5px 8px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        flex-wrap: wrap;
+      }
+      .mobile-header-brand {
+        min-width: 0;
+        gap: 8px;
+        flex: 1 1 auto;
+      }
+      .mobile-header-icon {
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
+      }
+      .mobile-header-icon svg {
+        width: 23px;
+        height: 23px;
+      }
+      .mobile-brand-name {
+        font-size: 12px;
+        letter-spacing: -0.025em;
+        white-space: nowrap;
+      }
+      .mobile-brand-tagline {
+        display: none !important;
+      }
+      .mobile-header-action {
+        min-width: 34px;
+        min-height: 34px;
+        height: 34px;
+        justify-content: center;
+        padding: 6px 8px;
+        border-radius: 9px;
+      }
+      .mobile-search {
+        order: 4 !important;
+        flex: 0 0 100%;
+        width: 100% !important;
+        margin-top: 0;
+      }
+      .mobile-store-label {
+        display: none;
+      }
+      .mobile-search input {
+        height: 34px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        border-radius: 9px;
+        font-size: 12px;
+      }
+      .mobile-category-nav {
+        padding: 4px 8px;
+        gap: 6px;
+      }
+      .mobile-category-nav .cat-pill {
+        min-height: 30px;
+        padding: 5px 9px;
+        border-radius: 8px;
+        font-size: 11px;
+        white-space: nowrap;
+      }
+      .mobile-deals-button {
+        min-height: 30px;
+        padding: 5px 8px;
+        border-radius: 8px;
+        white-space: nowrap;
+      }
+      #dealsToggleBtn span {
+        display: none;
+      }
+      .mobile-hero {
+        padding-top: 32px;
+        padding-bottom: 32px;
+      }
+      .mobile-hero h1 {
+        font-size: 30px;
+        line-height: 1.14;
+      }
+      .mobile-hero-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        width: 100%;
+      }
+      .mobile-hero-actions a,
+      .mobile-hero-actions button {
+        min-height: 48px;
+        justify-content: center;
+        padding-left: 12px;
+        padding-right: 12px;
+      }
+      .mobile-stats {
+        gap: 8px;
+      }
+      .mobile-stats p {
+        line-height: 1.25;
+      }
+      .mobile-highlight-card {
+        padding: 16px;
+      }
+      .mobile-gallery-main {
+        height: 220px;
+      }
+      .mobile-gallery-small {
+        height: 132px;
+      }
+      .mobile-category-grid {
+        gap: 10px;
+      }
+      .mobile-category-card {
+        min-height: 190px;
+        padding: 14px 8px;
+      }
+      .mobile-category-card h3 {
+        min-height: 40px;
+      }
+      .mobile-products-header {
+        align-items: stretch;
+      }
+      .mobile-sort-row {
+        width: 100%;
+      }
+      .mobile-sort-row select {
+        flex: 1;
+        min-width: 0;
+      }
+      .mobile-cart-item {
+        padding: 10px;
+      }
+      .mobile-modal-shell {
+        max-height: calc(100vh - 24px);
+        overflow-y: auto;
+        margin: 0;
+      }
+      .mobile-modal-header,
+      .mobile-modal-body,
+      .mobile-checkout-form {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+      .mobile-checkout-form {
+        padding-top: 16px;
+        padding-bottom: 16px;
+      }
+      .mobile-payment-options {
+        grid-template-columns: 1fr;
+      }
+      .mobile-payment-options label > div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 44px;
+        padding: 10px;
+      }
+      .mobile-payment-options label i {
+        display: inline;
+        margin: 0;
+      }
+      .mobile-checkout-summary {
+        align-items: flex-start;
+        gap: 8px;
+      }
+      .mobile-checkout-summary > span {
+        max-width: 116px;
+        text-align: right;
+      }
+      .mobile-cart-footer {
+        padding-bottom: calc(12px + env(safe-area-inset-bottom));
+      }
+      .mobile-cart-items {
+        padding: 12px;
+      }
+      .mobile-store-preview {
+        height: 150px;
+      }
+    }
+
+    :focus-visible {
+      outline: 3px solid #FACC15;
+      outline-offset: 3px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandOrange selection:text-white">
+
+  <!-- ==================== TOP ANNOUNCEMENT STRIP ==================== -->
+  <div class="bg-slate-900 text-white text-xs py-2 px-4">
+    <div class="announcement-mobile max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-freshGreen text-white">
+          <i class="fa-solid fa-truck-fast mr-1"></i> FREE Delivery
+        </span>
+        <span class="text-slate-200">On all orders above <strong>₹499</strong> across Murad Nagar, Ghaziabad!</span>
+      </div>
+      <div class="hidden sm:flex items-center gap-4 text-slate-300">
+        <span><i class="fa-solid fa-clock text-brandOrange mr-1"></i> Open Daily: 8:00 AM – 10:30 PM</span>
+        <a href="tel:+917217455770" class="hover:text-white transition"><i class="fa-solid fa-phone text-brandOrange mr-1"></i> +91 72174 55770</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN STICKY HEADER ==================== -->
+  <header class="sticky top-0 z-40 shadow-md">
+    <!-- Primary Orange Bar -->
+    <div class="bg-brandOrange text-white">
+      <div class="mobile-header-row max-w-7xl mx-auto px-3 sm:px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+        
+        <!-- Logo + Tagline -->
+        <a href="#" onclick="resetFilters(event)" class="mobile-header-brand flex items-center gap-3 group focus:outline-none">
+          <!-- Custom House + Cart SVG Emblem inspired by SR Super Store signage -->
+          <div class="mobile-header-icon w-12 h-12 bg-white rounded-xl flex items-center justify-center shadow-md group-hover:scale-105 transition-transform shrink-0">
+            <svg viewBox="0 0 64 64" class="w-9 h-9" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 29L32 10L56 29H49V52C49 53.6569 47.6569 55 46 55H18C16.3431 55 15 53.6569 15 52V29H8Z" fill="#F96302"/>
+              <path d="M22 33H42L39 45H25L22 33Z" fill="#FFFFFF"/>
+              <circle cx="27" cy="49" r="2.5" fill="#FACC15"/>
+              <circle cx="37" cy="49" r="2.5" fill="#FACC15"/>
+              <path d="M19 29H23L25 35" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-1.5">
+              <span class="mobile-brand-name font-display font-extrabold text-xl sm:text-2xl tracking-tight leading-none text-white drop-shadow-sm">
+                SR SUPER STORE
+              </span>
+            </div>
+            <span class="mobile-brand-tagline inline-block mt-1 bg-yellow-300 text-slate-900 font-semibold text-[11px] sm:text-xs px-2.5 py-0.5 rounded-md shadow-xs">
+              A house for your daily needs
+            </span>
+          </div>
+        </a>
+
+        <!-- Search Bar (Desktop & Tablet) -->
+        <div class="mobile-search order-3 md:order-2 w-full md:flex-1 md:max-w-xl">
+          <div class="relative flex items-center">
+            <input
+              id="searchInput"
+              type="text"
+              placeholder="Search Frooti, Lay's, Shampoo, Atta, Biscuits..."
+              class="w-full bg-white text-slate-800 placeholder-slate-400 pl-4 pr-20 py-2.5 rounded-xl text-sm font-medium shadow-inner focus:outline-none focus:ring-2 focus:ring-yellow-300"
+            />
+            <button
+              id="clearSearchBtn"
+              onclick="clearSearch()"
+              title="Clear search"
+              class="hidden absolute right-11 text-slate-400 hover:text-slate-600 p-1.5"
+            >
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <button
+              onclick="document.getElementById('productsSection').scrollIntoView({behavior: 'smooth'})"
+              aria-label="Search"
+              class="absolute right-1.5 bg-brandOrange hover:bg-brandOrangeDark text-white w-8 h-8 rounded-lg flex items-center justify-center transition"
+            >
+              <i class="fa-solid fa-magnifying-glass text-sm"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Header Actions: Store Locator & Cart Button -->
+        <div class="order-2 md:order-3 flex items-center gap-2 sm:gap-3">
+          <button
+            onclick="openStoreLocator()"
+            class="mobile-header-action flex items-center gap-2 bg-white/15 hover:bg-white/25 text-white px-3 py-2 rounded-xl text-xs sm:text-sm font-medium transition border border-white/20"
+          >
+            <i class="fa-solid fa-location-dot text-yellow-300"></i>
+            <span class="hidden lg:inline">Murad Nagar</span>
+            <span class="mobile-store-label lg:hidden">Store</span>
+          </button>
+
+          <button
+            onclick="toggleCartDrawer(true)"
+            class="mobile-header-action relative flex items-center gap-2.5 bg-slate-900 hover:bg-slate-800 text-white px-3.5 sm:px-4 py-2.5 rounded-xl text-sm font-semibold shadow-md transition active:scale-95"
+          >
+            <i class="fa-solid fa-cart-shopping text-yellow-300"></i>
+            <span class="hidden sm:inline">My Cart</span>
+            <span
+              id="headerCartBadge"
+              class="bg-freshGreen text-white text-xs font-bold px-2 py-0.5 rounded-full min-w-[22px] text-center"
+            >0</span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Secondary White Navigation Bar -->
+    <nav class="bg-white border-b border-slate-200">
+      <div class="mobile-category-nav max-w-7xl mx-auto px-4 flex items-center justify-between gap-2 overflow-x-auto no-scrollbar py-2">
+        <!-- Category Pills -->
+        <div id="navCategoryPills" class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button data-cat="All" onclick="selectCategory('All')" class="cat-pill active-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-brandOrange text-white transition">
+            <i class="fa-solid fa-border-all mr-1.5"></i>All Items
+          </button>
+          <button data-cat="Snacks & Munchies" onclick="selectCategory('Snacks & Munchies')" class="cat-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-700 hover:bg-orange-50 hover:text-brandOrange transition">
+            Snacks & Munchies
+          </button>
+          <button data-cat="Beverages & Drinks" onclick="selectCategory('Beverages & Drinks')" class="cat-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-700 hover:bg-orange-50 hover:text-brandOrange transition">
+            Beverages & Drinks
+          </button>
+          <button data-cat="Personal Care" onclick="selectCategory('Personal Care')" class="cat-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-700 hover:bg-orange-50 hover:text-brandOrange transition">
+            Personal Care
+          </button>
+          <button data-cat="Household Essentials" onclick="selectCategory('Household Essentials')" class="cat-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-700 hover:bg-orange-50 hover:text-brandOrange transition">
+            Household Essentials
+          </button>
+          <button data-cat="Festive & Sweets" onclick="selectCategory('Festive & Sweets')" class="cat-pill px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-700 hover:bg-orange-50 hover:text-brandOrange transition">
+            Festive & Sweets
+          </button>
+        </div>
+
+        <!-- Deals of the Day Toggle & Store Locator Quick Link -->
+        <div class="flex items-center gap-2 shrink-0 pl-2 border-l border-slate-200">
+          <button
+            id="dealsToggleBtn"
+            onclick="toggleDealsFilter()"
+            class="mobile-deals-button flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border border-orange-200 bg-orange-50 text-brandOrange hover:bg-brandOrange hover:text-white transition"
+          >
+            <i class="fa-solid fa-fire"></i>
+            <span>Deals of the Day</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative hero-aisle-bg text-white overflow-hidden">
+    <!-- Real storefront exterior -->
+    <div class="absolute inset-0 pointer-events-none">
+      <img
+        src="unnamed.webp"
+        alt="SR Super Store storefront on Main Kasba Road"
+        fetchpriority="high"
+        class="w-full h-full object-cover"
+      />
+      <div class="absolute inset-0 bg-slate-950/75"></div>
+    </div>
+
+    <div class="mobile-hero relative max-w-7xl mx-auto px-4 py-12 sm:py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <!-- Left Copy -->
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-xs border border-white/25 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium text-yellow-300">
+          <i class="fa-solid fa-store"></i>
+          <span>Main Kasba Road, Murad Nagar, Ghaziabad</span>
+        </div>
+
+        <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight">
+          Bringing the Store to Your Doorstep!
+          <span class="block text-yellow-300 mt-1">Fresh Groceries & Daily Essentials.</span>
+        </h1>
+
+        <p class="text-slate-200 text-sm sm:text-base max-w-xl leading-relaxed">
+          From refreshing beverages and crispy family snacks to trusted personal care and kitchen staples — shop directly from Murad Nagar’s favorite neighborhood supermarket at unbeatable wholesale & retail rates.
+        </p>
+
+        <div class="mobile-hero-actions flex flex-wrap items-center gap-3 pt-2">
+          <a
+            href="#productsSection"
+            class="inline-flex items-center gap-2 bg-brandOrange hover:bg-brandOrangeDark text-white font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-orange-950/40 transition transform hover:-translate-y-0.5"
+          >
+            <span>Shop Now</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <button
+            onclick="openStoreLocator()"
+            class="inline-flex items-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-xs text-white font-semibold px-5 py-3.5 rounded-xl border border-white/25 transition"
+          >
+            <i class="fa-solid fa-map-location-dot text-yellow-300"></i>
+            <span>Visit Store</span>
+          </button>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="mobile-stats grid grid-cols-3 gap-4 pt-4 max-w-md border-t border-white/15 text-xs sm:text-sm">
+          <div>
+            <p class="font-display font-bold text-lg sm:text-xl text-yellow-300">100%</p>
+            <p class="text-slate-300">Genuine Brands</p>
+          </div>
+          <div>
+            <p class="font-display font-bold text-lg sm:text-xl text-green-400">Up to 25%</p>
+            <p class="text-slate-300">Daily Savings</p>
+          </div>
+          <div>
+            <p class="font-display font-bold text-lg sm:text-xl text-white">Same Day</p>
+            <p class="text-slate-300">Local Delivery</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Visual Showcase Card + Starburst Badge -->
+      <div class="lg:col-span-5 relative flex justify-center">
+        <!-- Floating Starburst Badge -->
+        <div class="starburst-badge absolute -top-4 right-2 sm:right-6 z-20">
+          <div class="relative w-28 h-28 sm:w-32 sm:h-32 flex items-center justify-center text-center">
+            <svg viewBox="0 0 120 120" class="w-full h-full drop-shadow-xl">
+              <polygon
+                fill="#FACC15"
+                stroke="#F96302"
+                stroke-width="3"
+                points="60,2 72,15 90,9 95,27 113,31 108,49 120,63 106,76 111,94 93,98 88,116 70,109 60,120 48,109 30,116 25,98 7,94 12,76 0,63 12,49 7,31 25,27 30,9 48,15"
+              />
+            </svg>
+            <div class="absolute inset-0 flex flex-col items-center justify-center px-3">
+              <span class="font-display font-extrabold text-slate-900 text-xs sm:text-sm leading-tight uppercase">
+                Best Quality,<br/>Best Rate
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Highlight Card (Visual Shelf Preview) -->
+        <div class="mobile-highlight-card w-full max-w-md bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-5 shadow-2xl">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-yellow-300">
+              <i class="fa-solid fa-bolt mr-1"></i> Today's Shelf Highlights
+            </span>
+            <span class="bg-freshGreen text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">In Stock</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div onclick="quickAddById(1)" class="cursor-pointer bg-white rounded-xl p-3 text-slate-800 hover:shadow-lg transition group">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] font-bold bg-green-100 text-freshGreen px-2 py-0.5 rounded-md">17% OFF</span>
+                <span class="text-xs text-amber-500 font-bold">4.8 ★</span>
+              </div>
+              <div class="h-16 flex items-center justify-center my-1">
+                <!-- Mini Frooti Icon -->
+                <div class="w-9 h-14 rounded-lg bg-gradient-to-b from-amber-400 to-orange-500 flex items-center justify-center text-white font-display font-extrabold text-[9px] shadow-xs group-hover:scale-105 transition">
+                  FROOTI
+                </div>
+              </div>
+              <p class="font-bold text-xs truncate">Frooti Mango 1L</p>
+              <div class="flex items-center justify-between mt-1">
+                <span class="font-extrabold text-sm text-brandOrange">₹75 <span class="text-[11px] text-slate-400 line-through font-normal">₹90</span></span>
+                <span class="w-6 h-6 rounded-lg bg-orange-100 text-brandOrange flex items-center justify-center text-xs font-bold group-hover:bg-brandOrange group-hover:text-white transition">+</span>
+              </div>
+            </div>
+
+            <div onclick="quickAddById(2)" class="cursor-pointer bg-white rounded-xl p-3 text-slate-800 hover:shadow-lg transition group">
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] font-bold bg-green-100 text-freshGreen px-2 py-0.5 rounded-md">18% OFF</span>
+                <span class="text-xs text-amber-500 font-bold">4.7 ★</span>
+              </div>
+              <div class="h-16 flex items-center justify-center my-1">
+                <!-- Mini Lay's Icon -->
+                <div class="w-11 h-14 rounded-lg bg-gradient-to-b from-yellow-300 to-amber-400 flex items-center justify-center text-red-600 font-display font-extrabold text-[10px] shadow-xs group-hover:scale-105 transition">
+                  Lay's
+                </div>
+              </div>
+              <p class="font-bold text-xs truncate">Lay's Family Pack</p>
+              <div class="flex items-center justify-between mt-1">
+                <span class="font-extrabold text-sm text-brandOrange">₹45 <span class="text-[11px] text-slate-400 line-through font-normal">₹55</span></span>
+                <span class="w-6 h-6 rounded-lg bg-orange-100 text-brandOrange flex items-center justify-center text-xs font-bold group-hover:bg-brandOrange group-hover:text-white transition">+</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-3 pt-3 border-t border-white/15 flex items-center justify-between text-xs text-slate-200">
+            <span><i class="fa-solid fa-shield-halved text-yellow-300 mr-1"></i> Fresh Stock Arrived Today</span>
+            <a href="#productsSection" class="text-yellow-300 font-semibold hover:underline">View All 12 Items →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STORE PHOTO GALLERY ==================== -->
+  <section class="max-w-7xl mx-auto px-4 py-10">
+    <div class="mb-6">
+      <span class="text-xs font-bold uppercase tracking-wider text-brandOrange bg-orange-100 px-3 py-1 rounded-full">Inside SR Super Store</span>
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mt-2">Visit Your Neighborhood Store</h2>
+      <p class="text-slate-500 text-sm mt-1">A well-stocked local store for groceries, daily essentials, and household needs.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+      <figure class="md:col-span-6 overflow-hidden rounded-2xl border border-slate-100 shadow-sm">
+        <img
+          src="unnamed%20(1).webp"
+          alt="Wide view of SR Super Store aisles and stocked shelves"
+          loading="lazy"
+          decoding="async"
+          class="mobile-gallery-main w-full h-72 md:h-96 object-cover hover:scale-[1.02] transition-transform duration-500"
+        />
+      </figure>
+      <div class="md:col-span-6 grid grid-cols-2 gap-4">
+        <figure class="overflow-hidden rounded-2xl border border-slate-100 shadow-sm">
+          <img
+            src="unnamed%20(2).webp"
+            alt="Packaged groceries and festive products on store shelves"
+            loading="lazy"
+            decoding="async"
+            class="mobile-gallery-small w-full h-72 md:h-44 lg:h-[188px] object-cover hover:scale-[1.02] transition-transform duration-500"
+          />
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-100 shadow-sm">
+          <img
+            src="unnamed%20(3).webp"
+            alt="Checkout counter at SR Super Store"
+            loading="lazy"
+            decoding="async"
+            class="mobile-gallery-small w-full h-72 md:h-44 lg:h-[188px] object-cover hover:scale-[1.02] transition-transform duration-500"
+          />
+        </figure>
+        <figure class="col-span-2 overflow-hidden rounded-2xl border border-slate-100 shadow-sm">
+          <img
+            src="s-r-super-store-murad-nagar-ghaziabad-general-stores-2955xbd-250.jpg"
+            alt="Shelves stocked with beverages and household products"
+            loading="lazy"
+            decoding="async"
+            class="w-full h-44 md:h-36 lg:h-[188px] object-cover hover:scale-[1.02] transition-transform duration-500"
+          />
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SHOP BY CATEGORY SECTION ==================== -->
+  <section class="max-w-7xl mx-auto px-4 pt-12 pb-6">
+    <div class="text-center mb-8">
+      <span class="text-xs font-bold uppercase tracking-wider text-brandOrange bg-orange-100 px-3 py-1 rounded-full">Browse Aisles</span>
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mt-2">Shop by Category</h2>
+      <p class="text-slate-500 text-sm mt-1">Tap any aisle below to filter fresh store items instantly</p>
+    </div>
+
+    <div class="mobile-category-grid grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+      <!-- Category 1: Snacks & Munchies -->
+      <button
+        onclick="selectCategory('Snacks & Munchies', true)"
+        class="mobile-category-card group bg-white rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brandOrange/40 transition-all duration-300 hover:-translate-y-1.5 text-center flex flex-col items-center"
+      >
+        <div class="w-20 h-20 rounded-2xl bg-amber-50 group-hover:bg-amber-100 flex items-center justify-center mb-4 transition-colors">
+          <svg viewBox="0 0 80 80" class="w-14 h-14">
+            <rect x="14" y="14" width="26" height="50" rx="5" fill="#FACC15" stroke="#CA8A04" stroke-width="2"/>
+            <circle cx="27" cy="34" r="8" fill="#EF4444"/>
+            <text x="27" y="37" text-anchor="middle" fill="#FFF" font-size="6" font-weight="bold">LAY'S</text>
+            <rect x="42" y="20" width="24" height="44" rx="5" fill="#F97316" stroke="#C2410C" stroke-width="2"/>
+            <circle cx="54" cy="40" r="6" fill="#FDE047"/>
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-slate-800 group-hover:text-brandOrange text-sm sm:text-base transition-colors">
+          Snacks & Munchies
+        </h3>
+        <p class="text-xs text-slate-400 mt-1">Chips, Cookies & Namkeen</p>
+      </button>
+
+      <!-- Category 2: Beverages & Drinks -->
+      <button
+        onclick="selectCategory('Beverages & Drinks', true)"
+        class="mobile-category-card group bg-white rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brandOrange/40 transition-all duration-300 hover:-translate-y-1.5 text-center flex flex-col items-center"
+      >
+        <div class="w-20 h-20 rounded-2xl bg-green-50 group-hover:bg-green-100 flex items-center justify-center mb-4 transition-colors">
+          <svg viewBox="0 0 80 80" class="w-14 h-14">
+            <rect x="18" y="18" width="18" height="46" rx="6" fill="#22C55E" stroke="#15803D" stroke-width="2"/>
+            <rect x="23" y="12" width="8" height="6" rx="2" fill="#15803D"/>
+            <rect x="42" y="24" width="20" height="40" rx="4" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+            <rect x="48" y="18" width="8" height="6" rx="2" fill="#B45309"/>
+            <circle cx="52" cy="44" r="5" fill="#FEF08A"/>
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-slate-800 group-hover:text-brandOrange text-sm sm:text-base transition-colors">
+          Beverages & Drinks
+        </h3>
+        <p class="text-xs text-slate-400 mt-1">Juices, Sodas & Mango Drinks</p>
+      </button>
+
+      <!-- Category 3: Personal Care -->
+      <button
+        onclick="selectCategory('Personal Care', true)"
+        class="mobile-category-card group bg-white rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brandOrange/40 transition-all duration-300 hover:-translate-y-1.5 text-center flex flex-col items-center"
+      >
+        <div class="w-20 h-20 rounded-2xl bg-sky-50 group-hover:bg-sky-100 flex items-center justify-center mb-4 transition-colors">
+          <svg viewBox="0 0 80 80" class="w-14 h-14">
+            <rect x="18" y="20" width="22" height="44" rx="7" fill="#3B82F6" stroke="#1D4ED8" stroke-width="2"/>
+            <rect x="24" y="13" width="10" height="7" rx="2" fill="#1E3A8A"/>
+            <path d="M29 36C29 36 24 42 24 45C24 47.8 26.2 50 29 50C31.8 50 34 47.8 34 45C34 42 29 36 29 36Z" fill="#BAE6FD"/>
+            <rect x="44" y="26" width="18" height="38" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+            <rect x="44" y="38" width="18" height="10" fill="#F59E0B"/>
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-slate-800 group-hover:text-brandOrange text-sm sm:text-base transition-colors">
+          Personal Care
+        </h3>
+        <p class="text-xs text-slate-400 mt-1">Shampoos, Skincare & Grooming</p>
+      </button>
+
+      <!-- Category 4: Household Essentials -->
+      <button
+        onclick="selectCategory('Household Essentials', true)"
+        class="mobile-category-card group bg-white rounded-2xl p-5 sm:p-6 shadow-sm hover:shadow-xl border border-slate-100 hover:border-brandOrange/40 transition-all duration-300 hover:-translate-y-1.5 text-center flex flex-col items-center"
+      >
+        <div class="w-20 h-20 rounded-2xl bg-orange-50 group-hover:bg-orange-100 flex items-center justify-center mb-4 transition-colors">
+          <svg viewBox="0 0 80 80" class="w-14 h-14">
+            <rect x="16" y="22" width="24" height="42" rx="5" fill="#F97316" stroke="#C2410C" stroke-width="2"/>
+            <rect x="21" y="34" width="14" height="16" rx="2" fill="#FEF3C7"/>
+            <rect x="44" y="26" width="20" height="38" rx="6" fill="#0EA5E9" stroke="#0369A1" stroke-width="2"/>
+            <rect x="49" y="18" width="10" height="8" rx="2" fill="#EF4444"/>
+          </svg>
+        </div>
+        <h3 class="font-display font-bold text-slate-800 group-hover:text-brandOrange text-sm sm:text-base transition-colors">
+          Household Essentials
+        </h3>
+        <p class="text-xs text-slate-400 mt-1">Atta, Cleaners & Home Care</p>
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED PRODUCTS GRID SECTION ==================== -->
+  <section id="productsSection" class="max-w-7xl mx-auto px-4 py-10">
+    <!-- Section Header & Active Filter Status -->
+    <div class="mobile-products-header flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
+      <div>
+        <div class="flex items-center gap-2">
+          <h2 id="sectionHeading" class="font-display font-bold text-2xl sm:text-3xl text-slate-900">Featured Products</h2>
+          <span id="productCountBadge" class="bg-slate-200 text-slate-700 text-xs font-bold px-2.5 py-1 rounded-full">12 Items</span>
+        </div>
+        <p id="sectionSubheading" class="text-slate-500 text-sm mt-1">Handpicked bestsellers directly from SR Super Store shelves</p>
+      </div>
+
+      <div class="mobile-sort-row flex flex-wrap items-center gap-2">
+        <select
+          id="sortSelect"
+          onchange="renderProducts()"
+          class="bg-white border border-slate-200 text-slate-700 text-xs sm:text-sm font-medium rounded-xl px-3.5 py-2 focus:outline-none focus:ring-2 focus:ring-brandOrange"
+        >
+          <option value="featured">Sort: Popular Shelf Picks</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="discount">Highest Discount %</option>
+        </select>
+
+        <button
+          id="resetFilterBtn"
+          onclick="resetFilters(event)"
+          class="hidden text-xs sm:text-sm font-semibold text-brandOrange hover:underline px-2 py-1"
+        >
+          Reset Filters
+        </button>
+      </div>
+    </div>
+
+    <!-- Responsive 4-Column Product Grid -->
+    <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+      <!-- Product Cards injected dynamically by JS -->
+    </div>
+
+    <!-- Empty Search State -->
+    <div id="emptyState" class="hidden bg-white rounded-2xl border border-slate-200 p-12 text-center my-6">
+      <div class="w-16 h-16 bg-orange-50 text-brandOrange rounded-2xl flex items-center justify-center mx-auto mb-4 text-2xl">
+        <i class="fa-solid fa-basket-shopping"></i>
+      </div>
+      <h3 class="font-display font-bold text-lg text-slate-800">No matching products found</h3>
+      <p class="text-slate-500 text-sm mt-1 max-w-md mx-auto">Try searching for another item like Frooti, Lay's, Shampoo, Atta, or clear your active filters.</p>
+      <button onclick="resetFilters(event)" class="mt-4 bg-brandOrange hover:bg-brandOrangeDark text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition">
+        Show All Store Products
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== TRUST BADGES STRIP ==================== -->
+  <section class="max-w-7xl mx-auto px-4 py-8">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <!-- Trust 1 -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm flex items-center gap-4">
+        <div class="w-14 h-14 rounded-2xl bg-orange-100 text-brandOrange flex items-center justify-center text-2xl shrink-0">
+          <i class="fa-solid fa-truck-fast"></i>
+        </div>
+        <div>
+          <h3 class="font-display font-bold text-slate-900 text-base">Super Fast Delivery</h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Same-day doorstep delivery across Murad Nagar & nearby colonies.</p>
+        </div>
+      </div>
+
+      <!-- Trust 2 -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm flex items-center gap-4">
+        <div class="w-14 h-14 rounded-2xl bg-green-100 text-freshGreen flex items-center justify-center text-2xl shrink-0">
+          <i class="fa-solid fa-tags"></i>
+        </div>
+        <div>
+          <h3 class="font-display font-bold text-slate-900 text-base">Best Prices Guaranteed</h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Wholesale & retail rates with genuine MRP discounts every day.</p>
+        </div>
+      </div>
+
+      <!-- Trust 3 -->
+      <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm flex items-center gap-4">
+        <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center text-2xl shrink-0">
+          <i class="fa-solid fa-rotate-left"></i>
+        </div>
+        <div>
+          <h3 class="font-display font-bold text-slate-900 text-base">Easy Doorstep Returns</h3>
+          <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Hassle-free instant exchange or return at delivery or in-store.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ORANGE FOOTER ==================== -->
+  <footer class="bg-brandOrange text-white mt-10">
+    <div class="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8">
+      <!-- Store Info -->
+      <div class="lg:col-span-5 space-y-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-white rounded-xl flex items-center justify-center text-brandOrange font-display font-extrabold text-lg">
+            SR
+          </div>
+          <div>
+            <h3 class="font-display font-extrabold text-xl leading-none">SR SUPER STORE</h3>
+            <p class="text-xs text-yellow-200 font-medium mt-0.5">A house for your daily needs</p>
+          </div>
+        </div>
+        <p class="text-sm text-orange-50 leading-relaxed max-w-md">
+          Main Kasba Road, Murad Nagar, Ghaziabad, Uttar Pradesh - 201206. Your trusted neighborhood supermarket offering top FMCG brands, fresh staples, beverages, and festive gift packs at the best rates.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-1 text-xs font-medium">
+          <span class="bg-white/15 px-3 py-1.5 rounded-lg"><i class="fa-solid fa-phone mr-1.5 text-yellow-300"></i> +91 72174 55770</span>
+          <span class="bg-white/15 px-3 py-1.5 rounded-lg"><i class="fa-solid fa-clock mr-1.5 text-yellow-300"></i> 8:00 AM - 10:30 PM</span>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="lg:col-span-3 space-y-2.5">
+        <h4 class="font-display font-bold text-base text-yellow-300">Quick Aisles</h4>
+        <ul class="space-y-2 text-sm text-orange-50">
+          <li><button onclick="selectCategory('Snacks & Munchies', true)" class="hover:text-white hover:underline">Snacks & Munchies</button></li>
+          <li><button onclick="selectCategory('Beverages & Drinks', true)" class="hover:text-white hover:underline">Beverages & Drinks</button></li>
+          <li><button onclick="selectCategory('Personal Care', true)" class="hover:text-white hover:underline">Personal Care</button></li>
+          <li><button onclick="selectCategory('Household Essentials', true)" class="hover:text-white hover:underline">Household Essentials</button></li>
+          <li><button onclick="openStoreLocator()" class="hover:text-white hover:underline">Store Locator & Timings</button></li>
+        </ul>
+      </div>
+
+      <!-- Newsletter Subscription -->
+      <div class="lg:col-span-4 space-y-3">
+        <h4 class="font-display font-bold text-base text-yellow-300">Weekly Offers & Festive Alerts</h4>
+        <p class="text-sm text-orange-50">Subscribe to get special Murad Nagar store discounts & festive combo deals directly.</p>
+        <form onsubmit="handleNewsletterSubmit(event)" class="flex items-center bg-white rounded-xl p-1 shadow-md">
+          <input
+            id="newsletterInput"
+            type="email"
+            required
+            placeholder="Enter your email address..."
+            class="w-full bg-transparent text-slate-800 placeholder-slate-400 px-3 py-2 text-sm focus:outline-none"
+          />
+          <button
+            type="submit"
+            class="bg-brandOrange hover:bg-brandOrangeDark text-white font-semibold text-sm px-4 py-2 rounded-lg shrink-0 transition"
+          >
+            Subscribe
+          </button>
+        </form>
+        <p class="text-[11px] text-orange-100">Best Quality, Best Rate — Guaranteed every day.</p>
+      </div>
+    </div>
+
+    <div class="bg-brandOrangeDark/60 border-t border-white/15 py-4 px-4 text-center text-xs text-orange-100">
+      © 2026 SR Super Store, Main Kasba Road, Murad Nagar, Ghaziabad. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- ==================== SLIDE-OVER CART DRAWER ('MY CART') ==================== -->
+  <div id="cartOverlay" onclick="toggleCartDrawer(false)" class="fixed inset-0 bg-slate-900/50 backdrop-blur-xs z-50 hidden transition-opacity"></div>
+  <aside
+    id="cartDrawer"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Shopping cart"
+    class="fixed top-0 right-0 h-full w-full max-w-md bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col"
+  >
+    <!-- Drawer Header -->
+    <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between bg-white">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-orange-100 text-brandOrange flex items-center justify-center">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+        <div>
+          <h3 class="font-display font-bold text-lg text-slate-900 leading-none">My Cart</h3>
+          <span id="drawerItemCountText" class="text-xs text-slate-500">0 items selected</span>
+        </div>
+      </div>
+      <button onclick="toggleCartDrawer(false)" class="w-9 h-9 rounded-xl hover:bg-slate-100 text-slate-500 flex items-center justify-center transition">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+    </div>
+
+    <!-- Free Delivery Progress Bar -->
+    <div class="px-5 py-3 bg-orange-50/80 border-b border-orange-100">
+      <div class="flex items-center justify-between text-xs font-semibold mb-1.5">
+        <span id="freeDeliveryText" class="text-slate-700">Add ₹499 more for FREE Delivery</span>
+        <span id="freeDeliveryPercent" class="text-freshGreen font-bold">0%</span>
+      </div>
+      <div class="w-full h-2.5 bg-slate-200 rounded-full overflow-hidden">
+        <div id="freeDeliveryBar" class="h-full bg-freshGreen rounded-full transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Cart Items Scrollable Area -->
+    <div id="cartItemsContainer" class="mobile-cart-items flex-1 overflow-y-auto p-5 space-y-3">
+      <!-- Cart items rendered dynamically -->
+    </div>
+
+    <!-- Drawer Footer / Summary -->
+    <div id="cartDrawerFooter" class="mobile-cart-footer border-t border-slate-200 p-5 bg-slate-50 space-y-3">
+      <div class="space-y-1.5 text-sm">
+        <div class="flex justify-between text-slate-500">
+          <span>Total MRP Savings</span>
+          <span id="cartSavingsAmount" class="text-freshGreen font-semibold">-₹0</span>
+        </div>
+        <div class="flex justify-between text-slate-500">
+          <span>Delivery Fee</span>
+          <span id="cartDeliveryFee" class="font-medium text-slate-700">₹30</span>
+        </div>
+        <div class="flex justify-between items-center pt-2 border-t border-slate-200">
+          <span class="font-display font-bold text-base text-slate-900">Subtotal</span>
+          <span id="cartSubtotalAmount" class="font-display font-extrabold text-xl text-slate-900">₹0</span>
+        </div>
+      </div>
+
+      <button
+        id="proceedCheckoutBtn"
+        onclick="openCheckoutModal()"
+        disabled
+        class="w-full bg-brandOrange hover:bg-brandOrangeDark disabled:bg-slate-300 disabled:cursor-not-allowed text-white font-bold py-3.5 rounded-xl shadow-md transition flex items-center justify-center gap-2"
+      >
+        <span>Proceed to Checkout</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==================== STORE LOCATOR MODAL ==================== -->
+  <div id="storeLocatorModal" role="dialog" aria-modal="true" aria-labelledby="storeLocatorTitle" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-3 sm:p-4">
+    <div class="mobile-modal-shell bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl animate-fadeIn">
+      <div class="bg-brandOrange text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-solid fa-store text-yellow-300 text-lg"></i>
+          <h3 id="storeLocatorTitle" class="font-display font-bold text-lg">SR Super Store — Store Locator</h3>
+        </div>
+        <button onclick="closeStoreLocator()" class="text-white/80 hover:text-white p-1">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-4">
+        <!-- Store Card -->
+        <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 space-y-2.5">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <span class="inline-block bg-freshGreen text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1">OPEN NOW</span>
+              <h4 class="font-display font-bold text-slate-900 text-base">SR SUPER STORE (Flagship Branch)</h4>
+            </div>
+            <span class="bg-yellow-300 text-slate-900 text-[11px] font-bold px-2.5 py-1 rounded-lg">Best Quality, Best Rate</span>
+          </div>
+
+          <p class="text-sm text-slate-700 flex items-start gap-2">
+            <i class="fa-solid fa-location-dot text-brandOrange mt-1"></i>
+            <span>Main Kasba Road, Murad Nagar, Ghaziabad, Uttar Pradesh – 201206</span>
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1 text-xs text-slate-600">
+            <div class="bg-white p-2.5 rounded-lg border border-orange-100">
+              <span class="font-semibold text-slate-800 block"><i class="fa-solid fa-clock text-brandOrange mr-1"></i> Store Timings</span>
+              Mon – Sun: 8:00 AM to 10:30 PM
+            </div>
+            <div class="bg-white p-2.5 rounded-lg border border-orange-100">
+              <span class="font-semibold text-slate-800 block"><i class="fa-solid fa-phone text-brandOrange mr-1"></i> Store Helpline</span>
+              +91 72174 55770
+            </div>
+          </div>
+        </div>
+
+        <!-- Store exterior preview -->
+        <div class="mobile-store-preview relative rounded-xl overflow-hidden border border-slate-200 bg-slate-100 h-40 flex items-center justify-center">
+          <img
+            src="unnamed.webp"
+            alt="Exterior of SR Super Store"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute bottom-2.5 left-3 right-3 bg-white/95 backdrop-blur-xs px-3 py-2 rounded-lg shadow-sm flex items-center justify-between text-xs">
+            <span class="font-semibold text-slate-800"><i class="fa-solid fa-map-pin text-brandOrange mr-1"></i> Main Kasba Road, Murad Nagar</span>
+            <span class="text-freshGreen font-bold">2.5 km Delivery Radius</span>
+          </div>
+        </div>
+
+        <div class="flex justify-end gap-2 pt-2">
+          <button onclick="closeStoreLocator()" class="px-5 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CHECKOUT MODAL ==================== -->
+  <div id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="mobile-modal-shell bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl my-8">
+      <!-- Checkout Form View -->
+      <div id="checkoutFormView">
+        <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between">
+          <div>
+            <h3 id="checkoutTitle" class="font-display font-bold text-lg">Express Doorstep Checkout</h3>
+            <p class="text-xs text-slate-300">SR Super Store • Same-Day Delivery in Murad Nagar</p>
+          </div>
+          <button onclick="closeCheckoutModal()" class="text-slate-300 hover:text-white p-1">
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+        </div>
+
+        <form onsubmit="submitOrder(event)" class="mobile-checkout-form p-6 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+              <input type="text" required placeholder="e.g. Rahul Sharma" class="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brandOrange" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1">Mobile Number *</label>
+              <input type="tel" required placeholder="e.g. 9876543210" class="w-full border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brandOrange" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Delivery Address (Murad Nagar / Ghaziabad) *</label>
+            <textarea rows="2" required class="w-full border border-slate-300 rounded-xl px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brandOrange">House No. 42, Near Main Kasba Road, Murad Nagar, Ghaziabad - 201206</textarea>
+          </div>
+
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-2">Payment Method</label>
+            <div class="mobile-payment-options grid grid-cols-3 gap-2.5 text-xs font-semibold">
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="UPI" checked class="peer sr-only" />
+                <div class="border border-slate-200 peer-checked:border-brandOrange peer-checked:bg-orange-50 peer-checked:text-brandOrange rounded-xl p-3 text-center transition">
+                  <i class="fa-solid fa-qrcode text-base block mb-1"></i>
+                  UPI / QR
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="COD" class="peer sr-only" />
+                <div class="border border-slate-200 peer-checked:border-brandOrange peer-checked:bg-orange-50 peer-checked:text-brandOrange rounded-xl p-3 text-center transition">
+                  <i class="fa-solid fa-money-bill-wave text-base block mb-1"></i>
+                  Cash on Delivery
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="payment" value="Card" class="peer sr-only" />
+                <div class="border border-slate-200 peer-checked:border-brandOrange peer-checked:bg-orange-50 peer-checked:text-brandOrange rounded-xl p-3 text-center transition">
+                  <i class="fa-solid fa-credit-card text-base block mb-1"></i>
+                  Debit / Credit
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div class="mobile-checkout-summary bg-slate-50 rounded-xl p-3.5 border border-slate-200 flex items-center justify-between">
+            <div>
+              <span class="text-xs text-slate-500 block">Payable Amount (incl. Delivery)</span>
+              <span id="checkoutTotalDisplay" class="font-display font-extrabold text-xl text-slate-900">₹0</span>
+            </div>
+            <span class="text-xs font-semibold text-freshGreen bg-green-100 px-2.5 py-1 rounded-lg">
+              <i class="fa-solid fa-bolt mr-1"></i> 45-60 Mins Delivery
+            </span>
+          </div>
+
+          <button type="submit" class="w-full bg-freshGreen hover:bg-freshGreenDark text-white font-bold py-3.5 rounded-xl shadow-md transition">
+            Place Order Now
+          </button>
+        </form>
+      </div>
+
+      <!-- Order Confirmation Screen -->
+      <div id="orderConfirmationView" class="hidden p-8 text-center space-y-4">
+        <div class="w-20 h-20 rounded-full bg-green-100 text-freshGreen flex items-center justify-center mx-auto text-4xl shadow-inner">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-freshGreen bg-green-50 px-3 py-1 rounded-full">Demo Order Ready</span>
+          <h3 class="font-display font-extrabold text-2xl text-slate-900 mt-2">Thank You for Shopping!</h3>
+          <p class="text-sm text-slate-500 mt-1">This prototype generated an order reference. Connect a backend to confirm and send real orders.</p>
+        </div>
+        <div class="bg-orange-50 border border-orange-200 rounded-xl p-4 text-sm">
+          <p class="text-slate-600">Order Reference ID:</p>
+          <p id="generatedOrderId" class="font-display font-extrabold text-lg text-brandOrange mt-0.5">#SR-84920</p>
+        </div>
+        <button onclick="closeCheckoutModal()" class="w-full bg-brandOrange hover:bg-brandOrangeDark text-white font-bold py-3 rounded-xl transition">
+          Continue Shopping
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toastNotification" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-3">
+    <div class="bg-slate-900 text-white px-4 py-2.5 rounded-xl shadow-xl flex items-center gap-2.5 text-xs sm:text-sm font-medium border border-slate-700">
+      <i class="fa-solid fa-circle-check text-freshGreen"></i>
+      <span id="toastMessage">Added to cart</span>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // 1. PRODUCT CATALOG (Authentic items from SR Super Store shelves)
+    const PRODUCTS = [
+      {
+        id: 1,
+        name: "Frooti Mango Drink",
+        brand: "Parle Agro",
+        weight: "1 L",
+        category: "Beverages & Drinks",
+        price: 75,
+        mrp: 90,
+        rating: 4.8,
+        dealOfDay: true,
+        svgType: "frooti"
+      },
+      {
+        id: 2,
+        name: "Lay's Classic Family Pack",
+        brand: "Lay's",
+        weight: "150 g",
+        category: "Snacks & Munchies",
+        price: 45,
+        mrp: 55,
+        rating: 4.7,
+        dealOfDay: true,
+        svgType: "lays"
+      },
+      {
+        id: 3,
+        name: "Real Fruit Power Mixed Fruit Juice",
+        brand: "Real",
+        weight: "1 L",
+        category: "Beverages & Drinks",
+        price: 105,
+        mrp: 125,
+        rating: 4.6,
+        dealOfDay: false,
+        svgType: "real"
+      },
+      {
+        id: 4,
+        name: "Unibic Cookie Carnival Assorted Pack",
+        brand: "Unibic",
+        weight: "450 g",
+        category: "Snacks & Munchies",
+        price: 140,
+        mrp: 175,
+        rating: 4.7,
+        dealOfDay: true,
+        svgType: "unibic"
+      },
+      {
+        id: 5,
+        name: "Head & Shoulders Cool Menthol Shampoo",
+        brand: "Head & Shoulders",
+        weight: "340 ml",
+        category: "Personal Care",
+        price: 285,
+        mrp: 340,
+        rating: 4.6,
+        dealOfDay: false,
+        svgType: "headshoulders"
+      },
+      {
+        id: 6,
+        name: "Pantene Hair Fall Control Shampoo",
+        brand: "Pantene",
+        weight: "340 ml",
+        category: "Personal Care",
+        price: 260,
+        mrp: 315,
+        rating: 4.5,
+        dealOfDay: false,
+        svgType: "pantene"
+      },
+      {
+        id: 7,
+        name: "Limca Lime 'N' Lemoni Bottle",
+        brand: "Coca-Cola",
+        weight: "2 L",
+        category: "Beverages & Drinks",
+        price: 82,
+        mrp: 98,
+        rating: 4.6,
+        dealOfDay: false,
+        svgType: "limca"
+      },
+      {
+        id: 8,
+        name: "Bikano Rasmol & Meetha Chatpata Pack",
+        brand: "Bikano",
+        weight: "500 g",
+        category: "Festive & Sweets",
+        price: 195,
+        mrp: 240,
+        rating: 4.8,
+        dealOfDay: true,
+        svgType: "bikano"
+      },
+      {
+        id: 9,
+        name: "Appy Fizz Sparkling Apple Drink",
+        brand: "Parle Agro",
+        weight: "600 ml",
+        category: "Beverages & Drinks",
+        price: 35,
+        mrp: 40,
+        rating: 4.7,
+        dealOfDay: false,
+        svgType: "appyfizz"
+      },
+      {
+        id: 10,
+        name: "Spotzero Floor Cleaner & Mop Refill Combo",
+        brand: "Spotzero",
+        weight: "1 Combo",
+        category: "Household Essentials",
+        price: 249,
+        mrp: 320,
+        rating: 4.5,
+        dealOfDay: true,
+        svgType: "spotzero"
+      },
+      {
+        id: 11,
+        name: "Aashirvaad Shudh Chakki Atta",
+        brand: "Aashirvaad",
+        weight: "5 kg",
+        category: "Household Essentials",
+        price: 235,
+        mrp: 270,
+        rating: 4.9,
+        dealOfDay: false,
+        svgType: "aashirvaad"
+      },
+      {
+        id: 12,
+        name: "Kurkure Masala Munch Family Pack",
+        brand: "Kurkure",
+        weight: "150 g",
+        category: "Snacks & Munchies",
+        price: 35,
+        mrp: 45,
+        rating: 4.7,
+        dealOfDay: true,
+        svgType: "kurkure"
+      }
+    ];
+
+    // 2. CRISP CUSTOM SVG PRODUCT PACKAGING GENERATOR (100% reliable, colorful & authentic)
+    function getProductArtwork(type) {
+      const artworks = {
+        frooti: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="48" y="8" width="24" height="10" rx="3" fill="#15803D"/>
+            <path d="M44 18 L76 18 L82 36 L82 104 C82 109 78 112 73 112 L47 112 C42 112 38 109 38 104 L38 36 Z" fill="#F59E0B"/>
+            <rect x="38" y="45" width="44" height="42" fill="#16A34A"/>
+            <text x="60" y="64" text-anchor="middle" fill="#FACC15" font-family="Poppins,sans-serif" font-weight="800" font-size="11">FROOTI</text>
+            <circle cx="60" cy="77" r="6" fill="#F97316"/>
+          </svg>`,
+        lays: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="26" y="12" width="68" height="96" rx="10" fill="#FACC15" stroke="#EAB308" stroke-width="2"/>
+            <path d="M26 20 Q60 28 94 20" stroke="#CA8A04" stroke-width="2" fill="none"/>
+            <circle cx="60" cy="54" r="22" fill="#EF4444"/>
+            <text x="60" y="59" text-anchor="middle" fill="#FFFFFF" font-family="Poppins,sans-serif" font-weight="800" font-size="13">Lay's</text>
+            <ellipse cx="60" cy="88" rx="18" ry="8" fill="#FEF08A"/>
+          </svg>`,
+        real: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="52" y="8" width="16" height="8" rx="2" fill="#DC2626"/>
+            <rect x="34" y="16" width="52" height="94" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+            <rect x="34" y="16" width="52" height="24" rx="4" fill="#DC2626"/>
+            <text x="60" y="32" text-anchor="middle" fill="#FFFFFF" font-family="Poppins,sans-serif" font-weight="800" font-size="12">Réal</text>
+            <circle cx="60" cy="70" r="18" fill="#F97316"/>
+            <circle cx="53" cy="65" r="7" fill="#EF4444"/>
+            <circle cx="67" cy="74" r="7" fill="#22C55E"/>
+          </svg>`,
+        unibic: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="14" y="32" width="92" height="56" rx="8" fill="#7E22CE"/>
+            <rect x="22" y="40" width="38" height="16" rx="4" fill="#FFFFFF"/>
+            <text x="41" y="51" text-anchor="middle" fill="#7E22CE" font-family="Poppins,sans-serif" font-weight="800" font-size="9">UNIBIC</text>
+            <circle cx="80" cy="60" r="16" fill="#D97706"/>
+            <circle cx="75" cy="56" r="2" fill="#451A03"/>
+            <circle cx="84" cy="63" r="2" fill="#451A03"/>
+            <circle cx="78" cy="66" r="2" fill="#451A03"/>
+          </svg>`,
+        headshoulders: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="46" y="10" width="28" height="12" rx="3" fill="#1D4ED8"/>
+            <path d="M36 22 L84 22 L80 106 C80 110 76 112 72 112 L48 112 C44 112 40 110 40 106 Z" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+            <path d="M40 52 Q60 66 80 52 L80 86 Q60 96 40 86 Z" fill="#2563EB"/>
+            <text x="60" y="73" text-anchor="middle" fill="#FFFFFF" font-family="Inter,sans-serif" font-weight="700" font-size="8">HEAD &</text>
+            <text x="60" y="82" text-anchor="middle" fill="#93C5FD" font-family="Inter,sans-serif" font-weight="700" font-size="7">SHOULDERS</text>
+          </svg>`,
+        pantene: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="47" y="10" width="26" height="12" rx="3" fill="#D97706"/>
+            <rect x="38" y="22" width="44" height="90" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="2"/>
+            <rect x="38" y="48" width="44" height="32" fill="#F59E0B"/>
+            <text x="60" y="67" text-anchor="middle" fill="#FFFFFF" font-family="Poppins,sans-serif" font-weight="800" font-size="9">PANTENE</text>
+          </svg>`,
+        limca: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="50" y="8" width="20" height="9" rx="2" fill="#16A34A"/>
+            <path d="M45 17 L75 17 L82 40 L82 105 C82 110 78 112 73 112 L47 112 C42 112 38 110 38 105 L38 40 Z" fill="#DCFCE7" stroke="#86EFAC" stroke-width="2"/>
+            <rect x="38" y="48" width="44" height="30" fill="#16A34A"/>
+            <text x="60" y="67" text-anchor="middle" fill="#FEF08A" font-family="Poppins,sans-serif" font-weight="800" font-size="11">Limca</text>
+          </svg>`,
+        bikano: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="20" y="22" width="80" height="76" rx="8" fill="#DC2626"/>
+            <rect x="28" y="30" width="64" height="22" rx="4" fill="#FACC15"/>
+            <text x="60" y="45" text-anchor="middle" fill="#B91C1C" font-family="Poppins,sans-serif" font-weight="800" font-size="11">BIKANO</text>
+            <circle cx="46" cy="74" r="11" fill="#FEF3C7"/>
+            <circle cx="74" cy="74" r="11" fill="#F59E0B"/>
+          </svg>`,
+        appyfizz: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="51" y="8" width="18" height="9" rx="2" fill="#DC2626"/>
+            <path d="M46 17 L74 17 L79 42 L79 106 C79 110 75 112 71 112 L49 112 C45 112 41 110 41 106 L41 42 Z" fill="#1E293B"/>
+            <rect x="41" y="48" width="38" height="32" fill="#DC2626"/>
+            <text x="60" y="67" text-anchor="middle" fill="#FFFFFF" font-family="Poppins,sans-serif" font-weight="800" font-size="10">FIZZ</text>
+          </svg>`,
+        spotzero: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="24" y="26" width="36" height="82" rx="7" fill="#0EA5E9"/>
+            <rect x="33" y="16" width="18" height="10" rx="2" fill="#EF4444"/>
+            <text x="42" y="68" text-anchor="middle" fill="#FFFFFF" font-family="Poppins,sans-serif" font-weight="800" font-size="8">CLEAN</text>
+            <rect x="66" y="42" width="30" height="66" rx="6" fill="#F97316"/>
+            <circle cx="81" cy="72" r="9" fill="#FEF08A"/>
+          </svg>`,
+        aashirvaad: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="24" y="16" width="72" height="88" rx="8" fill="#B91C1C"/>
+            <rect x="32" y="26" width="56" height="24" rx="4" fill="#FACC15"/>
+            <text x="60" y="41" text-anchor="middle" fill="#7F1D1D" font-family="Poppins,sans-serif" font-weight="800" font-size="8">AASHIRVAAD</text>
+            <circle cx="60" cy="76" r="16" fill="#FDE68A"/>
+            <text x="60" y="80" text-anchor="middle" fill="#92400E" font-weight="800" font-size="10">ATTA</text>
+          </svg>`,
+        kurkure: `
+          <svg viewBox="0 0 120 120" class="w-24 h-24 drop-shadow-sm">
+            <rect x="26" y="12" width="68" height="96" rx="10" fill="#EA580C"/>
+            <rect x="34" y="34" width="52" height="26" rx="6" fill="#FACC15"/>
+            <text x="60" y="51" text-anchor="middle" fill="#9A3412" font-family="Poppins,sans-serif" font-weight="800" font-size="11">Kurkure</text>
+            <path d="M42 78 Q52 68 60 78 T78 78" stroke="#FEF08A" stroke-width="5" stroke-linecap="round" fill="none"/>
+          </svg>`
+      };
+      return artworks[type] || artworks.frooti;
+    }
+
+    // 3. STATE MANAGEMENT WITH LOCALSTORAGE PERSISTENCE
+    const STORAGE_KEY = 'sr_super_store_cart_v1';
+    function readStoredCart() {
+      try {
+        const storedCart = JSON.parse(localStorage.getItem(STORAGE_KEY));
+        if (!Array.isArray(storedCart)) return [];
+        return storedCart.filter(entry =>
+          entry &&
+          Number.isInteger(entry.id) &&
+          Number.isInteger(entry.qty) &&
+          entry.qty > 0 &&
+          PRODUCTS.some(product => product.id === entry.id)
+        );
+      } catch (error) {
+        return [];
+      }
+    }
+    let cart = readStoredCart();
+
+    let activeCategory = 'All';
+    let dealsOnly = false;
+    let searchQuery = '';
+
+    function saveCart() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(cart));
+      } catch (error) {
+        showToast("Cart is active for this visit, but could not be saved.");
+      }
+    }
+
+    // 4. FILTERING & RENDERING PRODUCTS GRID
+    function renderProducts() {
+      const grid = document.getElementById('productGrid');
+      const emptyState = document.getElementById('emptyState');
+      const countBadge = document.getElementById('productCountBadge');
+      const heading = document.getElementById('sectionHeading');
+      const resetBtn = document.getElementById('resetFilterBtn');
+      const sortValue = document.getElementById('sortSelect').value;
+
+      let filtered = PRODUCTS.filter(item => {
+        const matchesCat = activeCategory === 'All' || item.category === activeCategory;
+        const matchesDeal = !dealsOnly || item.dealOfDay;
+        const q = searchQuery.trim().toLowerCase();
+        const matchesSearch = !q ||
+          item.name.toLowerCase().includes(q) ||
+          item.brand.toLowerCase().includes(q) ||
+          item.category.toLowerCase().includes(q);
+        return matchesCat && matchesDeal && matchesSearch;
+      });
+
+      // Sorting
+      if (sortValue === 'price-low') {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (sortValue === 'price-high') {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (sortValue === 'discount') {
+        filtered.sort((a, b) => ((b.mrp - b.price) / b.mrp) - ((a.mrp - a.price) / a.mrp));
+      }
+
+      // Update headings & reset button visibility
+      const isFiltered = activeCategory !== 'All' || dealsOnly || searchQuery.trim() !== '';
+      resetBtn.classList.toggle('hidden', !isFiltered);
+
+      if (dealsOnly && activeCategory === 'All') {
+        heading.textContent = "Deals of the Day";
+      } else if (activeCategory !== 'All') {
+        heading.textContent = activeCategory;
+      } else {
+        heading.textContent = "Featured Products";
+      }
+
+      countBadge.textContent = `${filtered.length} ${filtered.length === 1 ? 'Item' : 'Items'}`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+
+      grid.innerHTML = filtered.map(product => {
+        const discountPct = Math.round(((product.mrp - product.price) / product.mrp) * 100);
+        const cartItem = cart.find(c => c.id === product.id);
+        const qty = cartItem ? cartItem.qty : 0;
+
+        return `
+          <div class="bg-white rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-300 p-4 flex flex-col justify-between group">
+            <div>
+              <!-- Top Badges Row -->
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="bg-freshGreen text-white text-[11px] font-bold px-2.5 py-0.5 rounded-md shadow-xs">
+                  ${discountPct}% OFF
+                </span>
+                ${product.dealOfDay
+                  ? `<span class="text-[11px] font-semibold text-brandOrange bg-orange-50 px-2 py-0.5 rounded-md"><i class="fa-solid fa-fire mr-1"></i>Hot Deal</span>`
+                  : `<span class="text-[11px] text-slate-400 font-medium">${product.category.split(' ')[0]}</span>`
+                }
+              </div>
+
+              <!-- Product Packaging Artwork -->
+              <div class="h-32 bg-slate-50 rounded-xl flex items-center justify-center my-2 group-hover:bg-orange-50/50 transition-colors">
+                <div class="transform group-hover:scale-105 transition-transform duration-300">
+                  ${getProductArtwork(product.svgType)}
+                </div>
+              </div>
+
+              <!-- Brand, Title, Weight & Rating -->
+              <div class="mt-3">
+                <div class="flex items-center justify-between text-xs text-slate-400">
+                  <span class="font-medium">${product.brand}</span>
+                  <span class="inline-flex items-center gap-1 font-bold text-slate-700 bg-amber-50 px-1.5 py-0.5 rounded-md">
+                    ${product.rating} <i class="fa-solid fa-star text-amber-400 text-[10px]"></i>
+                  </span>
+                </div>
+
+                <h3 class="font-display font-bold text-slate-900 text-sm sm:text-base mt-1 line-clamp-2 leading-snug min-h-[2.5rem]">
+                  ${product.name}
+                </h3>
+
+                <p class="text-xs text-slate-500 mt-1 font-medium">${product.weight}</p>
+              </div>
+            </div>
+
+            <!-- Price & Add-to-Cart / Live Quantity Stepper -->
+            <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+              <div>
+                <div class="flex items-baseline gap-1.5">
+                  <span class="font-display font-extrabold text-lg text-slate-900">₹${product.price}</span>
+                  <span class="text-xs text-slate-400 line-through">₹${product.mrp}</span>
+                </div>
+              </div>
+
+              ${qty === 0 ? `
+                <button
+                  onclick="addToCart(${product.id})"
+                  class="bg-brandOrange hover:bg-brandOrangeDark active:scale-95 text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-xl shadow-sm transition flex items-center gap-1.5"
+                >
+                  <i class="fa-solid fa-plus text-xs"></i>
+                  <span>Add to Cart</span>
+                </button>
+              ` : `
+                <div class="flex items-center bg-orange-50 border border-brandOrange rounded-xl overflow-hidden shadow-xs">
+                  <button
+                    onclick="updateQty(${product.id}, -1)"
+                    aria-label="Decrease quantity"
+                    class="w-8 h-8 flex items-center justify-center text-brandOrange hover:bg-brandOrange hover:text-white font-bold transition"
+                  >
+                    <i class="fa-solid fa-minus text-xs"></i>
+                  </button>
+                  <span class="px-2.5 font-display font-bold text-sm text-slate-900 select-none">${qty}</span>
+                  <button
+                    onclick="updateQty(${product.id}, 1)"
+                    aria-label="Increase quantity"
+                    class="w-8 h-8 flex items-center justify-center text-brandOrange hover:bg-brandOrange hover:text-white font-bold transition"
+                  >
+                    <i class="fa-solid fa-plus text-xs"></i>
+                  </button>
+                </div>
+              `}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // 5. CART OPERATIONS
+    function addToCart(productId) {
+      const existing = cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty = Math.min(99, existing.qty + 1);
+      } else {
+        cart.push({ id: productId, qty: 1 });
+      }
+      const product = PRODUCTS.find(p => p.id === productId);
+      saveCart();
+      renderProducts();
+      renderCart();
+      showToast(`Added "${product.name}" to My Cart`);
+    }
+
+    function quickAddById(productId) {
+      addToCart(productId);
+      toggleCartDrawer(true);
+    }
+
+    function updateQty(productId, delta) {
+      const index = cart.findIndex(item => item.id === productId);
+      if (index === -1) return;
+
+      cart[index].qty = Math.min(99, cart[index].qty + delta);
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+      saveCart();
+      renderProducts();
+      renderCart();
+    }
+
+    function removeFromCart(productId) {
+      cart = cart.filter(item => item.id !== productId);
+      saveCart();
+      renderProducts();
+      renderCart();
+      showToast("Item removed from cart");
+    }
+
+    // 6. RENDER SLIDE-OVER CART DRAWER & FREE DELIVERY PROGRESS BAR
+    function renderCart() {
+      const container = document.getElementById('cartItemsContainer');
+      const headerBadge = document.getElementById('headerCartBadge');
+      const countText = document.getElementById('drawerItemCountText');
+      const subtotalEl = document.getElementById('cartSubtotalAmount');
+      const savingsEl = document.getElementById('cartSavingsAmount');
+      const deliveryFeeEl = document.getElementById('cartDeliveryFee');
+      const checkoutBtn = document.getElementById('proceedCheckoutBtn');
+
+      const freeDeliveryText = document.getElementById('freeDeliveryText');
+      const freeDeliveryPercent = document.getElementById('freeDeliveryPercent');
+      const freeDeliveryBar = document.getElementById('freeDeliveryBar');
+
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      headerBadge.textContent = totalItems;
+      countText.textContent = `${totalItems} ${totalItems === 1 ? 'item' : 'items'} in your basket`;
+
+      if (cart.length === 0) {
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12">
+            <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center text-2xl mb-3">
+              <i class="fa-solid fa-cart-arrow-down"></i>
+            </div>
+            <h4 class="font-display font-bold text-slate-800">Your cart is empty</h4>
+            <p class="text-xs text-slate-500 mt-1 max-w-xs">Add fresh groceries, snacks, or daily essentials from SR Super Store shelves.</p>
+            <button onclick="toggleCartDrawer(false)" class="mt-4 bg-brandOrange text-white text-xs font-bold px-4 py-2.5 rounded-xl">
+              Start Shopping
+            </button>
+          </div>
+        `;
+        subtotalEl.textContent = '₹0';
+        savingsEl.textContent = '-₹0';
+        deliveryFeeEl.textContent = '₹30';
+        checkoutBtn.disabled = true;
+
+        freeDeliveryText.textContent = 'Add ₹499 more for FREE Delivery';
+        freeDeliveryPercent.textContent = '0%';
+        freeDeliveryBar.style.width = '0%';
+        return;
+      }
+
+      let subtotal = 0;
+      let totalMrp = 0;
+
+      container.innerHTML = cart.map(entry => {
+        const product = PRODUCTS.find(p => p.id === entry.id);
+        if (!product) return '';
+        const itemTotal = product.price * entry.qty;
+        subtotal += itemTotal;
+        totalMrp += product.mrp * entry.qty;
+
+        return `
+          <div class="flex items-center gap-3 bg-white border border-slate-100 rounded-xl p-3 shadow-2xs">
+            <div class="w-14 h-14 bg-slate-50 rounded-lg flex items-center justify-center shrink-0 overflow-hidden">
+              <div class="scale-50">${getProductArtwork(product.svgType)}</div>
+            </div>
+
+            <div class="flex-1 min-w-0">
+              <h4 class="font-bold text-xs sm:text-sm text-slate-900 truncate">${product.name}</h4>
+              <p class="text-[11px] text-slate-400">${product.weight} • ₹${product.price} each</p>
+              <div class="flex items-center gap-2 mt-1">
+                <span class="font-display font-bold text-sm text-brandOrange">₹${itemTotal}</span>
+                <span class="text-[11px] text-slate-400 line-through">₹${product.mrp * entry.qty}</span>
+              </div>
+            </div>
+
+            <div class="flex flex-col items-end gap-1.5">
+              <button onclick="removeFromCart(${product.id})" title="Remove item" class="text-slate-300 hover:text-red-500 text-xs transition">
+                <i class="fa-solid fa-trash-can"></i>
+              </button>
+              <div class="flex items-center bg-slate-100 rounded-lg overflow-hidden">
+                <button onclick="updateQty(${product.id}, -1)" class="w-6 h-6 flex items-center justify-center text-slate-700 hover:bg-brandOrange hover:text-white text-xs font-bold transition">-</button>
+                <span class="px-2 text-xs font-bold text-slate-900">${entry.qty}</span>
+                <button onclick="updateQty(${product.id}, 1)" class="w-6 h-6 flex items-center justify-center text-slate-700 hover:bg-brandOrange hover:text-white text-xs font-bold transition">+</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const savings = totalMrp - subtotal;
+      const FREE_DELIVERY_THRESHOLD = 499;
+      const isFreeDelivery = subtotal >= FREE_DELIVERY_THRESHOLD;
+      const deliveryCharge = isFreeDelivery ? 0 : 30;
+      const remaining = Math.max(0, FREE_DELIVERY_THRESHOLD - subtotal);
+      const pct = Math.min(100, Math.round((subtotal / FREE_DELIVERY_THRESHOLD) * 100));
+
+      subtotalEl.textContent = `₹${subtotal + deliveryCharge}`;
+      savingsEl.textContent = `-₹${savings}`;
+      deliveryFeeEl.innerHTML = isFreeDelivery
+        ? `<span class="text-freshGreen font-bold">FREE</span>`
+        : `₹30`;
+      checkoutBtn.disabled = false;
+
+      if (isFreeDelivery) {
+        freeDeliveryText.innerHTML = `<span class="text-freshGreen font-bold">🎉 You unlocked FREE Delivery!</span>`;
+      } else {
+        freeDeliveryText.innerHTML = `Add <span class="text-brandOrange font-bold">₹${remaining}</span> more for <strong>FREE Delivery</strong>`;
+      }
+      freeDeliveryPercent.textContent = `${pct}%`;
+      freeDeliveryBar.style.width = `${pct}%`;
+    }
+
+    // 7. CATEGORY, SEARCH & DEALS INTERACTIONS
+    function selectCategory(category, shouldScroll = false) {
+      activeCategory = category;
+
+      // Update active pill styling
+      document.querySelectorAll('.cat-pill').forEach(btn => {
+        const isMatch = btn.getAttribute('data-cat') === category;
+        if (isMatch) {
+          btn.classList.add('bg-brandOrange', 'text-white', 'font-semibold');
+          btn.classList.remove('text-slate-700', 'hover:bg-orange-50', 'hover:text-brandOrange', 'font-medium');
+        } else {
+          btn.classList.remove('bg-brandOrange', 'text-white', 'font-semibold');
+          btn.classList.add('text-slate-700', 'hover:bg-orange-50', 'hover:text-brandOrange', 'font-medium');
+        }
+      });
+
+      renderProducts();
+      if (shouldScroll) {
+        document.getElementById('productsSection').scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function toggleDealsFilter() {
+      dealsOnly = !dealsOnly;
+      const btn = document.getElementById('dealsToggleBtn');
+      if (dealsOnly) {
+        btn.classList.remove('bg-orange-50', 'text-brandOrange');
+        btn.classList.add('bg-brandOrange', 'text-white');
+      } else {
+        btn.classList.add('bg-orange-50', 'text-brandOrange');
+        btn.classList.remove('bg-brandOrange', 'text-white');
+      }
+      renderProducts();
+      document.getElementById('productsSection').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    const searchInput = document.getElementById('searchInput');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      clearSearchBtn.classList.toggle('hidden', searchQuery.length === 0);
+      renderProducts();
+    });
+
+    function clearSearch() {
+      searchQuery = '';
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      renderProducts();
+    }
+
+    function resetFilters(e) {
+      if (e) e.preventDefault();
+      activeCategory = 'All';
+      dealsOnly = false;
+      searchQuery = '';
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      document.getElementById('sortSelect').value = 'featured';
+
+      const dealsBtn = document.getElementById('dealsToggleBtn');
+      dealsBtn.classList.add('bg-orange-50', 'text-brandOrange');
+      dealsBtn.classList.remove('bg-brandOrange', 'text-white');
+
+      selectCategory('All', false);
+    }
+
+    // 8. DRAWERS & MODALS
+    function toggleCartDrawer(open) {
+      const overlay = document.getElementById('cartOverlay');
+      const drawer = document.getElementById('cartDrawer');
+      if (open) {
+        overlay.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+        requestAnimationFrame(() => drawer.classList.remove('translate-x-full'));
+      } else {
+        drawer.classList.add('translate-x-full');
+        document.body.classList.remove('overflow-hidden');
+        setTimeout(() => overlay.classList.add('hidden'), 280);
+      }
+    }
+
+    function openStoreLocator() {
+      const modal = document.getElementById('storeLocatorModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeStoreLocator() {
+      const modal = document.getElementById('storeLocatorModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openCheckoutModal() {
+      toggleCartDrawer(false);
+      const modal = document.getElementById('checkoutModal');
+      document.getElementById('checkoutFormView').classList.remove('hidden');
+      document.getElementById('orderConfirmationView').classList.add('hidden');
+
+      // Calculate final payable
+      const subtotal = cart.reduce((sum, entry) => {
+        const p = PRODUCTS.find(item => item.id === entry.id);
+        return sum + (p ? p.price * entry.qty : 0);
+      }, 0);
+      const delivery = subtotal >= 499 ? 0 : 30;
+      document.getElementById('checkoutTotalDisplay').textContent = `₹${subtotal + delivery}`;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCheckoutModal() {
+      const modal = document.getElementById('checkoutModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function submitOrder(e) {
+      e.preventDefault();
+      const randomOrderNum = Math.floor(10000 + Math.random() * 90000);
+      document.getElementById('generatedOrderId').textContent = `#SR-${randomOrderNum}`;
+      document.getElementById('checkoutFormView').classList.add('hidden');
+      document.getElementById('orderConfirmationView').classList.remove('hidden');
+
+      // Clear cart upon successful order
+      cart = [];
+      saveCart();
+      renderProducts();
+      renderCart();
+    }
+
+    function handleNewsletterSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('newsletterInput');
+      if (input.value.trim()) {
+        showToast("Thanks! Your offer alert preference is saved for this demo.");
+        input.value = '';
+      }
+    }
+
+    // 9. TOAST FEEDBACK
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toastNotification');
+      document.getElementById('toastMessage').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-3');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-3');
+      }, 2400);
+    }
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+      closeStoreLocator();
+      closeCheckoutModal();
+      toggleCartDrawer(false);
+    });
+
+    // INITIALIZE ON PAGE LOAD
+    window.addEventListener('DOMContentLoaded', () => {
+      renderProducts();
+      renderCart();
+    });
+  </script>
+</body>
+</html>
